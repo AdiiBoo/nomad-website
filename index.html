@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOMAD — Voyage léger, simple, intelligent</title>
+  <meta name="description" content="NOMAD conçoit des essentiels premium pour voyager léger, simplement, sans stress. Valises, organisation, accessoires intelligents." />
+
+  <!-- Tailwind CDN (simple, sans build) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    html { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  </style>
+</head>
+
+<body class="bg-[#0B1220] text-white antialiased">
+  <!-- Top bar -->
+  <div class="w-full border-b border-white/10 bg-[#0B1220]/80 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+      <a href="#" class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-white/10">
+          <span class="text-sm font-semibold tracking-wide">N</span>
+        </span>
+        <span class="text-sm font-semibold tracking-[0.25em]">NOMAD</span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm text-white/80 md:flex">
+        <a class="hover:text-white" href="#flagship">Valise</a>
+        <a class="hover:text-white" href="#collection">Collection</a>
+        <a class="hover:text-white" href="#story">Philosophie</a>
+        <a class="hover:text-white" href="#support">Support</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#collection" class="hidden rounded-xl border border-white/15 px-4 py-2 text-sm text-white/90 hover:bg-white/10 md:inline-flex">Découvrir</a>
+        <a href="#flagship" class="inline-flex rounded-xl bg-white px-4 py-2 text-sm font-semibold text-[#0B1220] hover:bg-white/90">
+          Voir NOMAD ONE
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0">
+      <div class="absolute -top-40 left-1/2 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-white/10 blur-3xl"></div>
+      <div class="absolute -bottom-48 right-0 h-[420px] w-[420px] rounded-full bg-[#E7D8B1]/10 blur-3xl"></div>
+    </div>
+
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-2 md:py-20">
+      <div>
+        <p class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70">
+          <span class="h-1.5 w-1.5 rounded-full bg-[#E7D8B1]"></span>
+          Premium • Minimal • Intelligent
+        </p>
+
+        <h1 class="mt-6 text-4xl font-semibold tracking-tight md:text-5xl">
+          Voyage léger.<br class="hidden md:block" />
+          Voyage libre.
+        </h1>
+
+        <p class="mt-5 max-w-xl text-base leading-relaxed text-white/75 md:text-lg">
+          NOMAD conçoit des essentiels premium pour voyager sans stress : organisation simple, design calme, détails intelligents.
+          Zéro prise de tête. Juste profiter du voyage.
+        </p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#collection" class="inline-flex items-center justify-center rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-[#0B1220] hover:bg-white/90">
+            Découvrir la collection
+          </a>
+          <a href="#problem" class="inline-flex items-center justify-center rounded-2xl border border-white/15 px-6 py-3 text-sm font-semibold text-white/90 hover:bg-white/10">
+            Pourquoi NOMAD ?
+          </a>
+        </div>
+
+        <div class="mt-9 grid grid-cols-3 gap-4 text-xs text-white/70 md:max-w-md">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-white font-semibold">30 jours</div>
+            <div class="mt-1">Essai & retours</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-white font-semibold">5 ans</div>
+            <div class="mt-1">Garantie</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-white font-semibold">24/7</div>
+            <div class="mt-1">Support</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product visual (placeholder) -->
+      <div class="relative">
+        <div class="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/0 p-6">
+          <div class="rounded-2xl bg-[#0F1A2F] p-6">
+            <div class="flex items-center justify-between">
+              <span class="text-xs text-white/70">NOMAD ONE</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-xs text-white/70">Carry-on</span>
+            </div>
+
+            <div class="mt-6 grid gap-4">
+              <div class="h-44 rounded-2xl bg-gradient-to-tr from-white/10 to-white/5"></div>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div class="text-sm font-semibold">Ultra léger</div>
+                  <div class="mt-1 text-xs text-white/70">Optimisé pour le carry-on</div>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div class="text-sm font-semibold">Silencieux</div>
+                  <div class="mt-1 text-xs text-white/70">Roues premium</div>
+                </div>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div class="text-sm font-semibold">Organisation intelligente</div>
+                <div class="mt-1 text-xs text-white/70">Compartiments simples, compression, accès rapide.</div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex gap-3">
+              <a href="#flagship" class="flex-1 rounded-2xl bg-white px-5 py-3 text-center text-sm font-semibold text-[#0B1220] hover:bg-white/90">Voir le produit</a>
+              <a href="#collection" class="flex-1 rounded-2xl border border-white/15 px-5 py-3 text-center text-sm font-semibold text-white/90 hover:bg-white/10">Explorer</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="mt-4 text-center text-xs text-white/50">
+          Visuels produit : placeholders (à remplacer par tes photos premium).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem / Solution -->
+  <section id="problem" class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <div class="grid gap-10 md:grid-cols-2">
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-8">
+        <h2 class="text-2xl font-semibold tracking-tight">Le voyage moderne est devenu… bruyant.</h2>
+        <ul class="mt-6 space-y-3 text-sm text-white/75">
+          <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Valises lourdes, roues bruyantes, zéro confort.</li>
+          <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Désorganisation : on cherche tout au mauvais moment.</li>
+          <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Stress aéroport : poids, chargeurs, documents, pertes.</li>
+          <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/60"></span>Trop de gadgets inutiles.</li>
+        </ul>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/0 p-8">
+        <h2 class="text-2xl font-semibold tracking-tight">NOMAD retire le superflu.</h2>
+        <p class="mt-4 text-sm leading-relaxed text-white/75">
+          Chaque produit est conçu pour simplifier : moins d’objets, plus de clarté, des détails premium qui enlèvent le stress.
+        </p>
+
+        <div class="mt-6 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-sm font-semibold">Simple</div>
+            <div class="mt-1 text-xs text-white/70">Tout est évident. Rien d’inutile.</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-sm font-semibold">Léger</div>
+            <div class="mt-1 text-xs text-white/70">Conçu pour voyager en cabine.</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-sm font-semibold">Premium</div>
+            <div class="mt-1 text-xs text-white/70">Matériaux durables, finitions calmes.</div>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+            <div class="text-sm font-semibold">Intelligent</div>
+            <div class="mt-1 text-xs text-white/70">Des solutions utiles, pas des gadgets.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flagship -->
+  <section id="flagship" class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-white/60">Flagship</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight md:text-4xl">NOMAD ONE</h2>
+        <p class="mt-3 max-w-2xl text-sm leading-relaxed text-white/75">
+          La valise cabine premium pensée pour le “carry-on only” : légère, silencieuse, organisée, et prête pour le voyage moderne.
+        </p>
+      </div>
+      <a href="#collection" class="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-[#0B1220] hover:bg-white/90">
+        Voir la collection
+      </a>
+    </div>
+
+    <div class="mt-10 grid gap-4 md:grid-cols-3">
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Roues silencieuses</h3>
+        <p class="mt-2 text-sm text-white/75">Finition premium, roulage fluide, zéro bruit inutile.</p>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Organisation claire</h3>
+        <p class="mt-2 text-sm text-white/75">Compression + accès rapide pour voyager sans chaos.</p>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Prête à évoluer</h3>
+        <p class="mt-2 text-sm text-white/75">Compatible tracker / accessoires NOMAD (option).</p>
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-3xl border border-white/10 bg-gradient-to-b from-[#E7D8B1]/10 to-white/0 p-7">
+      <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+        <div>
+          <div class="text-sm text-white/70">À partir de</div>
+          <div class="text-2xl font-semibold">349€</div>
+          <div class="mt-1 text-xs text-white/60">Prix indicatif • à ajuster selon ta stratégie.</div>
+        </div>
+        <div class="flex gap-3">
+          <a class="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-[#0B1220] hover:bg-white/90" href="#">
+            Ajouter au panier
+          </a>
+          <a class="rounded-2xl border border-white/15 px-6 py-3 text-sm font-semibold text-white/90 hover:bg-white/10" href="#">
+            Détails
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <div class="flex items-end justify-between gap-6">
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-white/60">Collection</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight">Les essentiels NOMAD</h2>
+        <p class="mt-3 max-w-2xl text-sm text-white/75">
+          Une gamme courte, cohérente, premium. Chaque produit retire une friction du voyage.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <!-- Card -->
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div class="h-28 rounded-2xl bg-white/10"></div>
+        <h3 class="mt-5 text-lg font-semibold">NOMAD ONE</h3>
+        <p class="mt-2 text-sm text-white/75">Valise cabine premium</p>
+        <p class="mt-3 text-sm font-semibold">349€</p>
+        <a class="mt-4 inline-flex w-full items-center justify-center rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-[#0B1220] hover:bg-white/90" href="#">
+          Voir
+        </a>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div class="h-28 rounded-2xl bg-white/10"></div>
+        <h3 class="mt-5 text-lg font-semibold">Packing Cubes</h3>
+        <p class="mt-2 text-sm text-white/75">Organisation compression</p>
+        <p class="mt-3 text-sm font-semibold">69€</p>
+        <a class="mt-4 inline-flex w-full items-center justify-center rounded-2xl border border-white/15 px-5 py-3 text-sm font-semibold text-white/90 hover:bg-white/10" href="#">
+          Voir
+        </a>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div class="h-28 rounded-2xl bg-white/10"></div>
+        <h3 class="mt-5 text-lg font-semibold">Weekender</h3>
+        <p class="mt-2 text-sm text-white/75">Sac week-end premium</p>
+        <p class="mt-3 text-sm font-semibold">219€</p>
+        <a class="mt-4 inline-flex w-full items-center justify-center rounded-2xl border border-white/15 px-5 py-3 text-sm font-semibold text-white/90 hover:bg-white/10" href="#">
+          Voir
+        </a>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div class="h-28 rounded-2xl bg-white/10"></div>
+        <h3 class="mt-5 text-lg font-semibold">Smart Tag</h3>
+        <p class="mt-2 text-sm text-white/75">Anti-perte (option)</p>
+        <p class="mt-3 text-sm font-semibold">49€</p>
+        <a class="mt-4 inline-flex w-full items-center justify-center rounded-2xl border border-white/15 px-5 py-3 text-sm font-semibold text-white/90 hover:bg-white/10" href="#">
+          Voir
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <div class="grid gap-4 md:grid-cols-3">
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Livraison simple</h3>
+        <p class="mt-2 text-sm text-white/75">Expédition rapide, suivi clair, retours sans friction.</p>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Qualité vérifiée</h3>
+        <p class="mt-2 text-sm text-white/75">Matériaux durables, détails premium, tests réels.</p>
+      </div>
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-7">
+        <h3 class="text-lg font-semibold">Support humain</h3>
+        <p class="mt-2 text-sm text-white/75">Réponses rapides, solutions simples, zéro stress.</p>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/0 p-8">
+      <p class="text-sm text-white/70">Avis</p>
+      <div class="mt-3 grid gap-4 md:grid-cols-3">
+        <blockquote class="rounded-2xl border border-white/10 bg-white/5 p-5 text-sm text-white/80">“Enfin une marque qui comprend le carry-on only. Simple, beau, efficace.”</blockquote>
+        <blockquote class="rounded-2xl border border-white/10 bg-white/5 p-5 text-sm text-white/80">“Le design est calme, ça respire. Et l’organisation interne est juste parfaite.”</blockquote>
+        <blockquote class="rounded-2xl border border-white/10 bg-white/5 p-5 text-sm text-white/80">“Zéro gadget. Juste des détails utiles. Exactement ce que je voulais.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="mx-auto max-w-6xl px-5 py-14 md:py-20">
+    <div class="rounded-3xl border border-white/10 bg-white/5 p-8 md:p-10">
+      <p class="text-xs uppercase tracking-[0.25em] text-white/60">Pourquoi NOMAD</p>
+      <h2 class="mt-4 text-3xl font-semibold tracking-tight">Moins d’objets. Plus de voyage.</h2>
+      <p class="mt-4 max-w-3xl text-sm leading-relaxed text-white/75">
+        Le voyage doit être fluide. NOMAD crée une gamme courte d’essentiels premium conçus pour réduire le stress :
+        organisation claire, matériaux fiables, détails intelligents. Le résultat : tu voyages léger, tu profites plus.
+      </p>
+      <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+        <a class="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-[#0B1220] hover:bg-white/90" href="#collection">Explorer</a>
+        <a class="rounded-2xl border border-white/15 px-6 py-3 text-sm font-semibold text-white/90 hover:bg-white/10" href="#support">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="support" class="border-t border-white/10 bg-[#0B1220]">
+    <div class="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-4">
+      <div>
+        <div class="text-sm font-semibold tracking-[0.25em]">NOMAD</div>
+        <p class="mt-3 text-sm text-white/70">Essentiels premium pour voyager léger, simplement, sans stress.</p>
+      </div>
+
+      <div>
+        <div class="text-sm font-semibold">Produits</div>
+        <ul class="mt-3 space-y-2 text-sm text-white/70">
+          <li><a class="hover:text-white" href="#flagship">NOMAD ONE</a></li>
+          <li><a class="hover:text-white" href="#collection">Collection</a></li>
+          <li><a class="hover:text-white" href="#">Accessoires</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="text-sm font-semibold">Support</div>
+        <ul class="mt-3 space-y-2 text-sm text-white/70">
+          <li><a class="hover:text-white" href="#">Livraison & retours</a></li>
+          <li><a class="hover:text-white" href="#">Garantie</a></li>
+          <li><a class="hover:text-white" href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="text-sm font-semibold">Réseaux</div>
+        <ul class="mt-3 space-y-2 text-sm text-white/70">
+          <li><a class="hover:text-white" href="#">Instagram</a></li>
+          <li><a class="hover:text-white" href="#">TikTok</a></li>
+          <li><a class="hover:text-white" href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-xs text-white/50 md:flex-row md:items-center md:justify-between">
+        <span>© <span id="year"></span> NOMAD. Tous droits réservés.</span>
+        <span>Confidentialité • CGV • Mentions légales</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
